@@ -182,10 +182,19 @@ Chen's *On a conjecture in Diophantine approximations* series, J. Number Theory)
 
 ## License & citation
 
-Apache-2.0 (see [`LICENSE`](LICENSE)). Citation metadata in
+CC-BY-4.0 since 11 December 2026 (see [`LICENSE`](LICENSE) and [`NOTICE.md`](NOTICE.md); earlier versions: Apache-2.0). Citation metadata in
 [`CITATION.cff`](CITATION.cff). Author: **Vico Bonfioli**.
 
 **AI assistance.** The Lean development, exploration, and exposition in this
 repository were assisted by an AI language model (Anthropic's Claude). All
 mathematical claims are the author's responsibility; the formal proofs are
 machine-checked by Lean/Mathlib (axioms disclosed above and in the source).
+
+## Citation and licence
+
+CC-BY-4.0, author Vico Bonfioli. Any reuse of this repository or of part of it, including the Lean code and
+adaptations or ports of it, requires attribution in the form given in [`NOTICE.md`](NOTICE.md):
+
+> Vico Bonfioli, *The n=3 view-obstruction coordinate bound: a sorry-free Lean 4 formalization*, https://github.com/ElVec1o/kravitz-lonely-runner-n3.
+
+Anyone who uses or reproves a result stated here is asked to cite it in the same form.

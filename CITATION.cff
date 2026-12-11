@@ -18,7 +18,7 @@ authors:
     # orcid: "https://orcid.org/0000-0000-0000-0000"   # uncomment + fill once you have one
 version: "1.0.0"
 date-released: "2026-06-02"
-license: Apache-2.0
+license: CC-BY-4.0
 repository-code: "https://github.com/ElVec1o/kravitz-lonely-runner-n3"
 keywords:
   - Lonely Runner Conjecture
