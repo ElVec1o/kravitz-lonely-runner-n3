@@ -188,8 +188,7 @@ value-spectrum statement — *every triple has $\mathrm{ML}=s/(3s+1)$ for some
 $s\in\mathbb N$ or $\mathrm{ML}\ge 1/3$* — whereas this development formalizes
 the **finiteness / near-equality classification** (the low-loneliness triples
 have bounded coordinates), a related but distinct result obtained
-**independently by Y-G Chen** (exact reference per N. Kravitz, private
-communication, June 2026; these finite-checking results are now known to
+**independently by Y-G Chen** (these finite-checking results are now known to
 reduce to finite calculations via the later Giri–Kravitz and Jain–Kravitz
 works). The `double_band_*` lemmas and the `Kravitz…` file names are written
 in the spirit of [arXiv:1912.06034, §7 / Lemma 7.1] but are not literal

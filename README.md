@@ -16,8 +16,7 @@ bound `δ₂(4) ≤ 3/14`.
 
 This identification of the finitely many near-minimal-loneliness ("near-equality")
 triples was obtained independently by **Yong-Gao Chen** in his work on the
-3-dimensional view-obstruction problem (exact reference per N. Kravitz, private
-communication, 2026). It is **related to but distinct from** Kravitz's Theorem 7.2 —
+3-dimensional view-obstruction problem. It is **related to but distinct from** Kravitz's Theorem 7.2 —
 see [*Relationship to the literature*](#relationship-to-the-literature) below.
 
 Here `‖x‖` is the distance from `x` to the nearest integer,
@@ -134,7 +133,7 @@ about the *values* of maximal loneliness for three runners:
 What this repository formalizes is a **different** (though closely related) statement:
 a *finiteness / coordinate bound* on the triples of small loneliness — an
 identification of all near-equality cases — rather than the value-spectrum dichotomy
-above. As N. Kravitz noted (private communication, June 2026), that near-equality
+above. That near-equality
 identification was obtained **independently by Y-G Chen**, and these finite-checking
 results are now known to reduce to finite calculations via the later Giri–Kravitz and
 Jain–Kravitz works. Accordingly, the covering lemma in `KravitzCovering.lean`
@@ -177,7 +176,7 @@ N. Kravitz, *Barely lonely runners and very lonely runners*, Combinatorial Theor
 **1** (2021), [arXiv:1912.06034](https://arxiv.org/abs/1912.06034).
 
 Y-G. Chen, work on the 3-dimensional view-obstruction problem (independent source of
-the near-equality classification; exact reference per N. Kravitz, priv. comm. — see
+the near-equality classification; see
 Chen's *On a conjecture in Diophantine approximations* series, J. Number Theory).
 
 ## License & citation
